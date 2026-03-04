@@ -1,0 +1,7 @@
+body{
+
+background: -webkit-linear-gradient(180deg, rgb(214, 220, 255), rgb(35, 0, 52));
+background: -moz-linear-gradient(180deg, rgb(214, 220, 255), rgb(35, 0, 52));
+background: linear-gradient(180deg, rgb(214, 220, 255), rgb(35, 0, 52));
+background-attachment: fixed;
+}
